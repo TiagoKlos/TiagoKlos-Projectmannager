@@ -1,7 +1,7 @@
 package com.projectmannage.ProjetMannage.domain.entity;
 
 import java.time.LocalDate;
-import java.util.List
+import java.util.List;
 public class Member {
 
     private String id;
@@ -9,6 +9,5 @@ public class Member {
     private String secret;
     private String email;
     private Boolean deleted;
-    private List<Project>;
-    projects;
+    private List<Project> projects;
 }

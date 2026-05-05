@@ -21,7 +21,7 @@ public class ProjectService {
                 .name(saveProjectData.getName())
                 .description(saveProjectData.getDescription())
                 .initialDate(saveProjectData.getInitialDate())
-                .finalDate(saveProjectData.getInitialFinal())
+                .finalDate(saveProjectData.getFinalDate())
                 .status(ProjectStatus.PEDDING)
                 .build();
 

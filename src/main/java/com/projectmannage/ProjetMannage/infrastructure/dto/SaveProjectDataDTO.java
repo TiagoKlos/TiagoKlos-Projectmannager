@@ -10,7 +10,7 @@ public class SaveProjectDataDTO {
     private final String name;
     private final String description;
     private final LocalDate initialDate;
-    private final LocalDate initialFinal;
+    private final LocalDate finalDate;
     private final String status;
 
 }
