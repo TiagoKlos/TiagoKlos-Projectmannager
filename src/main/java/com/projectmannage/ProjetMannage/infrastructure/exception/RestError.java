@@ -8,7 +8,7 @@ import java.util.List;
 @Data
 @Builder
 public class RestError {
-    private final String errorcode;
+    private final String errorCode;
     private final String errorMenssage;
     private final List<String> details;
     private final String status;
